@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kharoshthi&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>News | 聖誕暖心食堂</title>
+</head>
+<body>
+    <header class="page-header">
+        <h1><a href="index.html" class="brand-logo">聖誕暖心食堂</a></h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="index.html" class="active">News</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner-wrap">
+        <img class="banner" src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1600&q=80" alt="聖誕暖心食堂橫幅">
+    </div>
+
+    <div class="new-content wp">
+        <article>
+            <div class="post-info">
+                <h2 class="post-title">冬季香料熱紅酒與手工薑餅登場</h2>
+                <p class="post-date">12/25<span>2026</span></p>
+                <p class="post-cat">類別：聖誕節慶特集</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=1000&q=80" alt="手工聖誕薑餅與甜點">
+            <p>冷冷的平安夜，最適合用一桌熱騰騰的聖誕料理溫暖身心。我們嚴選肉桂、丁香與新鮮柳橙慢火熬煮香料熱紅酒，搭配現烤酥脆的蜂蜜薑餅與金黃多汁的爐烤火雞，每一口都是滿滿的節慶幸福感。</p>
+
+            <div class="story-wrap">
+                <div id="flip">
+                    <span>閱讀小故事：樹幹蛋糕（Bûche de Noël）的由來</span>
+                    <span>＋</span>
+                </div>
+                <div id="panel">
+                    樹幹蛋糕起源於法國，過去歐洲家庭在聖誕夜會在壁爐裡燃燒一根巨大的木頭以祈求來年好運。後來人們將蛋糕捲成木頭形狀，淋上濃郁巧克力甘納許並灑上白雪般的糖粉，成為餐桌上最具代表性的聖誕甜點。
+                </div>
+            </div>
+        </article>
+
+        <aside>
+            <h3>店內導覽</h3>
+            <ul>
+                <li><a href="menu.html">聖誕招牌料理</a></li>
+                <li><a href="menu.html">節慶派對套餐</a></li>
+                <li><a href="contact.html">門市與預訂</a></li>
+            </ul>
+            <img class="lef" src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=500&q=80" alt="聖誕禮物與點心">
+
+            <div class="mini-widget">
+                <div class="mini-btns">
+                    <button id="cover" class="text-btn">點亮燈飾</button>
+                    <button id="discover" class="text-btn">關閉</button>
+                    <button id="btn" class="text-btn">送出禮物</button>
+                </div>
+                <div class="lights-row">
+                    <div id="div1"></div>
+                    <div id="div2"></div>
+                    <div id="div3"></div>
+                </div>
+                <div class="gift-track">
+                    <div id="cube">🎁</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="ft">
+        <p>©2026 版權所有 聖誕暖心食堂</p>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            $('#flip').click(function () {
+                $('#panel').slideToggle('slow');
+            });
+
+            // 點亮燈飾：淡入並進入明亮閃爍模式
+            $('#cover').click(function () {
+                $('.lights-row').addClass('bright-on');
+                $('#div1').fadeIn(400);
+                $('#div2').fadeIn(800);
+                $('#div3').fadeIn(1200);
+            });
+
+            // 關閉燈飾：淡出並移除高亮
+            $('#discover').click(function () {
+                $('.lights-row').removeClass('bright-on');
+                $('#div1').fadeOut(400);
+                $('#div2').fadeOut(800);
+                $('#div3').fadeOut(1200);
+            });
+
+            $('#btn').click(function () {
+                $('#cube').animate({ left: '180px', opacity: '0.4' }, 'slow');
+            });
+        });
+    </script>
+</body>
+</html>

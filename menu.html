@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kharoshthi&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Menu | 聖誕限定美食</title>
+</head>
+<body>
+    <!-- 頁首導覽列 -->
+    <header class="page-header">
+        <h1>
+            <a href="index.html" class="brand-logo">聖誕暖心食堂</a>
+        </h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="index.html">News</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="wp">
+        <h2 class="page-title">聖誕限定美味 & 派對套餐</h2>
+
+        <!-- jQuery 互動篩選按鈕 -->
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">全部顯示</button>
+            <button class="filter-btn" data-filter="single">單點招牌料理</button>
+            <button class="filter-btn" data-filter="combo">超值派對套餐</button>
+        </div>
+
+        <!-- 四宮格網格 -->
+        <div class="ki">
+            <!-- 單點 1 -->
+            <div class="pq" data-cat="single">
+                <span class="badge single-badge">單點招牌</span>
+                <img src="https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=800&q=80" alt="香料爐烤火雞">
+                <h3 class="pizza-title">香料爐烤全雞 <span class="price-tag">NT$ 1,280</span></h3>
+                <p>以迷迭香、百里香與奶油低溫慢烤至外皮金黃酥脆，肉質多汁鮮嫩，是聖誕餐桌上的絕對主角。</p>
+            </div>
+
+            <!-- 單點 2 -->
+            <div class="pq" data-cat="single">
+                <span class="badge single-badge">單點招牌</span>
+                <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=800&q=80" alt="聖誕樹幹蛋糕與甜點">
+                <h3 class="pizza-title">經典巧克力樹幹蛋糕 <span class="price-tag">NT$ 580</span></h3>
+                <p>濃郁苦甜巧克力甘納許捲入綿密海綿蛋糕，灑上如初雪般的糖粉，為平安夜畫下完美句點。</p>
+            </div>
+
+            <!-- 單點 3 -->
+            <div class="pq" data-cat="single">
+                <span class="badge single-badge">冬季飲品</span>
+                <img src="https://images.unsplash.com/photo-1514995428455-447d4443fa7f?auto=format&fit=crop&w=800&q=80" alt="冬季香料熱紅酒">
+                <h3 class="pizza-title">肉桂柳橙熱紅酒 <span class="price-tag">NT$ 220</span></h3>
+                <p>加入新鮮甜橙、肉桂棒、八角與蜂蜜溫熱煮沸，果香與木質香料交織，暖胃又充滿節日氣息。</p>
+            </div>
+
+            <!-- 單點 4 -->
+            <div class="pq" data-cat="single">
+                <span class="badge single-badge">節慶點心</span>
+                <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=800&q=80" alt="手工糖霜薑餅人">
+                <h3 class="pizza-title">蜂蜜糖霜薑餅禮盒 <span class="price-tag">NT$ 320</span></h3>
+                <p>手工烘烤酥脆薑餅，淋上香甜糖霜彩繪，微辛的薑香與蜂蜜甜味完美融合，送禮自用兩相宜。</p>
+            </div>
+
+            <!-- 套餐 1 -->
+            <div class="pq" data-cat="combo">
+                <span class="badge combo-badge">超值套餐</span>
+                <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=80" alt="雙人溫馨聖誕餐">
+                <h3 class="pizza-title">A. 雙人平安夜微醺餐 <span class="price-tag">NT$ 1,380</span></h3>
+                <p>內含：烤春雞半隻 ＋ 濃郁南瓜濃湯 2 碗 ＋ 糖霜薑餅小份 ＋ 肉桂香料熱紅酒 2 杯。</p>
+            </div>
+
+            <!-- 套餐 2 -->
+            <div class="pq" data-cat="combo">
+                <span class="badge combo-badge">超值套餐</span>
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="四人歡聚派對餐">
+                <h3 class="pizza-title">B. 四人聖誕派對盛宴 <span class="price-tag">NT$ 2,480</span></h3>
+                <p>內含：香料爐烤全雞 1 隻 ＋ 松露野菇披薩 1 份 ＋ 樹幹蛋糕 1 條 ＋ 分享瓶飲品，聚會首選！</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 頁尾版權宣告 -->
+    <footer class="ft">
+        <p>©2026 聖誕暖心食堂 | 版權所有</p>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            $('.filter-btn').click(function () {
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+
+                const filter = $(this).data('filter');
+                if (filter === 'all') {
+                    $('.pq').fadeIn(400);
+                } else {
+                    $('.pq').hide();
+                    $('.pq[data-cat="' + filter + '"]').fadeIn(400);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

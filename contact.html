@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kharoshthi&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Contact | 聖誕預訂與聯絡我們</title>
+</head>
+<body>
+    <!-- 頁首導覽列 -->
+    <header class="page-header">
+        <h1>
+            <a href="index.html" class="brand-logo"> 聖誕暖心食堂</a>
+        </h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="index.html">News</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="wp">
+        <section class="contact-section">
+            <h2 class="page-title"> 聯絡我們 / 聖誕預訂</h2>
+            <div class="contact-grid">
+                <!-- 左側：門市資訊 -->
+                <div class="contact-info">
+                    <h3>聖誕暖心食堂 門市資訊</h3>
+                    <ul>
+                        <li><strong>地址：</strong>雲林縣斗六市大學路三段 123 號（示範地址）</li>
+                        <li><strong>電話：</strong>(05) 555-1225</li>
+                        <li><strong>⏰營業時間：</strong>每日 11:00 - 21:30（12/24、12/25 延長至 23:00）</li>
+                        <li><strong>提醒：</strong>爐烤全雞與派對套餐建議提前 3 天預訂喔！</li>
+                    </ul>
+                </div>
+
+                <!-- 右側：預訂表單 -->
+                <form id="order-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">您的姓名</label>
+                        <input type="text" id="name" placeholder="請輸入姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="item">想預訂的餐點 / 套餐</label>
+                        <select id="item">
+                            <option value="香料爐烤全雞">香料爐烤全雞 (NT$ 1,280)</option>
+                            <option value="雙人平安夜微醺餐">A. 雙人平安夜微醺餐 (NT$ 1,380)</option>
+                            <option value="四人聖誕派對盛宴">B. 四人聖誕派對盛宴 (NT$ 2,480)</option>
+                            <option value="其他單點或洽詢">其他單點或活動洽詢</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="note">備註（例如：取餐日期、是否去冰/無酒精）</label>
+                        <textarea id="note" rows="3" placeholder="填寫您的特殊需求..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">送出聖誕預訂</button>
+                    <p id="form-msg" class="form-msg"></p>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- 頁尾版權宣告 -->
+    <footer class="ft">
+        <p>©2026 聖誕暖心食堂 | 版權所有</p>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            $('#order-form').submit(function (e) {
+                e.preventDefault();
+                const userName = $('#name').val();
+                const selectedItem = $('#item').val();
+                $('#form-msg')
+                    .hide()
+                    .html(`謝謝 <strong>${userName}</strong>！我們已收到您對「${selectedItem}」的預訂訊息，祝您聖誕快樂！`)
+                    .slideDown('slow');
+                $(this)[0].reset();
+            });
+        });
+    </script>
+</body>
+</html>
